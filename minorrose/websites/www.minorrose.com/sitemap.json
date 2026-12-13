@@ -1,0 +1,83 @@
+{
+  "provider": "minorrose",
+  "name": "Minor Rose",
+  "source": "https://www.minorrose.com/",
+  "reviewed": "2026-12-13",
+  "location": {
+    "address": "125 E 17th St, New York, NY 10003",
+    "timezone": "America/New_York",
+    "publishedHours": [
+      {
+        "days": [
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri"
+        ],
+        "opens": "10:00",
+        "closes": "19:00"
+      },
+      {
+        "days": [
+          "Sat"
+        ],
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "url": "https://www.minorrose.com/",
+      "sections": [
+        {
+          "label": "About",
+          "topics": [
+            "Location",
+            "Hours",
+            "Contact",
+            "Social"
+          ]
+        },
+        {
+          "label": "Services",
+          "topics": [
+            "Menu",
+            "Consultation",
+            "Cancellation policy"
+          ]
+        },
+        {
+          "label": "Stylists",
+          "topics": [
+            "Bradley Scott Rosen",
+            "Kristine Eleni",
+            "Chair rental"
+          ]
+        },
+        {
+          "label": "Gallery",
+          "topics": [
+            "Salon photography"
+          ]
+        }
+      ],
+      "externalLinks": [
+        {
+          "label": "Book Now",
+          "host": "www.vagaro.com",
+          "path": "/Users/BusinessWidget.aspx",
+          "note": "Use the live homepage link for the encoded widget parameters."
+        },
+        {
+          "label": "Instagram",
+          "host": "www.instagram.com"
+        },
+        {
+          "label": "Graphics Dept.",
+          "host": "www.graphicsdept.com"
+        }
+      ]
+    }
+  ]
+}
